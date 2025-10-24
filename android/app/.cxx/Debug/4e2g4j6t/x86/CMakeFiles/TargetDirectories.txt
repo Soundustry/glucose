@@ -1,0 +1,2 @@
+/Users/soundustry/development/flutterProject/glucose/android/app/.cxx/Debug/4e2g4j6t/x86/CMakeFiles/edit_cache.dir
+/Users/soundustry/development/flutterProject/glucose/android/app/.cxx/Debug/4e2g4j6t/x86/CMakeFiles/rebuild_cache.dir
